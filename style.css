@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color: white;
+}
+/* container pai dos filmes */
+.grid-filmes{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+   
+}
+img{
+   
+    width: 100%;
+    max-width: 250px;
+    border-radius: 15px;
+    border: solid blue 1px;
+} 
+
+header{
+    height: 10vh;
+    text-align: center;
+    padding-top: 20px;
+
+}
+main{
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+footer{
+    height: 10px;
+    text-align: center;
+    padding: 20px;
+
+}
+/* responsividade */
+/* quando a tela for menor que 768px aplica esse estilo */
+@media (max-width: 768px){
+body{
+    background-color: mediumslateblue;
+}
+.grid-filmes{
+    grid-template-columns: repeat(2, 1fr);
+}
+main{
+    height: auto;
+}
+}
+@media(max-width:535px){
+    .grid-filmes{
+        grid-template-columns: repeat(1,1fr);
+    }
+    img{
+        max-width: 350px;
+    }
+}
